@@ -1,0 +1,14 @@
+# Yocto's own repos (each is already a Git repo)
+layers/
+
+# Everything generated under build/, except the config
+build/*
+!build/conf/
+
+# Safety net for large or generated files
+*.wic*
+*.ext4*
+*.zst
+*.pyc
+bitbake.lock
+bitbake-cookerdaemon.log
